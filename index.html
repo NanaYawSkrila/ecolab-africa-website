@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EcoLab Africa (ELA)</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" href="assets/images/favicon.ico" type="image/x-icon" />
+</head>
+<body>
+  <header>
+  <div class="container navbar">
+    <div class="logo-title">
+      <img src="assets/images/EcoLab Logo.png" alt="EcoLab Africa Logo" />
+      <h1>EcoLab Africa (ELA)</h1>
+    </div>
+    <nav id="nav-menu">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="request.html" class="btn-nav">Request Proposal</a></li>
+      </ul>
+    </nav>
+    <div class="menu-toggle" id="menu-toggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+</header>
+
+
+  <!-- FULL-WIDTH SLIDER -->
+<section class="slider">
+  <div class="slides fade">
+    <img src="images/group.jpg" alt="Research and Innovation">
+    <div class="caption">Empowering Decisions with Evidence-Based Research</div>
+  </div>
+
+  <div class="slides fade">
+    <img src="images/single.jpg" alt="Data Analysis">
+    <div class="caption">Data-Driven Insights for Policy and Practice</div>
+  </div>
+
+  <div class="slides fade">
+    <img src="images/hero_image.png" alt="Monitoring and Evaluation">
+    <div class="caption">Partner with Us for Sustainable Impact</div>
+  </div>
+
+  <div class="slides fade">
+    <img src="images/single1.jpg" alt="Community Collaboration">
+    <div class="caption">Driving Change Across Africa</div>
+  </div>
+
+  <!-- Navigation arrows -->
+  <button class="prev" onclick="moveSlide(-1)">&#10094;</button>
+  <button class="next" onclick="moveSlide(1)">&#10095;</button>
+
+  <!-- Dots -->
+  <div class="dots">
+    <span class="dot" onclick="currentSlide(0)"></span>
+    <span class="dot" onclick="currentSlide(1)"></span>
+    <span class="dot" onclick="currentSlide(2)"></span>
+    <span class="dot" onclick="currentSlide(3)"></span>
+  </div>
+</section>
+
+
+  <section class="hero">
+    <div class="container">
+      <h2>Partner with EcoLab Africa Today</h2>
+      <p>Your trusted partner for research, data, and policy solutions across Africa.</p>
+      <a href="request.html" class="btn">Request Proposal</a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 EcoLab Africa. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/scripts.js"></script>
+</body>
+</html>

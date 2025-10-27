@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Request Proposal - EcoLab Africa</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" href="assets/images/favicon.ico" type="image/x-icon" />
+  <style>
+    /* Request Page Styling */
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f5f6f7;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #00543d;
+      color: white;
+      padding: 1rem 0;
+      text-align: center;
+    }
+
+    .request-form {
+      max-width: 650px;
+      margin: 3rem auto;
+      background: white;
+      padding: 2.5rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+
+    .request-form h2 {
+      text-align: center;
+      color: #00543d;
+      margin-bottom: 1rem;
+    }
+
+    .request-form p {
+      text-align: center;
+      color: #555;
+      font-size: 0.95rem;
+      margin-bottom: 2rem;
+    }
+
+    .request-form form {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .request-form label {
+      font-weight: 600;
+      margin-bottom: 0.3rem;
+      color: #333;
+    }
+
+    .request-form input,
+    .request-form textarea {
+      margin-bottom: 1.2rem;
+      padding: 0.75rem;
+      font-size: 1rem;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      transition: border-color 0.3s ease;
+    }
+
+    .request-form input:focus,
+    .request-form textarea:focus {
+      outline: none;
+      border-color: #00543d;
+    }
+
+    .request-form button {
+      background-color: #00543d;
+      color: white;
+      border: none;
+      padding: 0.9rem;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 1rem;
+      font-weight: 600;
+      transition: background-color 0.3s ease;
+    }
+
+    .request-form button:hover {
+      background-color: #00795f;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      background-color: #222;
+      color: white;
+      margin-top: 3rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Request a Proposal</h1>
+  </header>
+
+  <section class="request-form">
+    <h2>Submit Your Request</h2>
+    <p>Provide your details and project information below. Our team will contact you shortly.</p>
+
+    <form action="https://formsubmit.co/i.abraham.m07@gmail.com" method="POST">
+      <!-- Protect form from spam -->
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_next" value="https://ecolabafrica.org/thank-you.html">
+
+      <label for="name">Full Name:</label>
+      <input type="text" id="name" name="name" placeholder="Your full name" required>
+
+      <label for="email">Email Address:</label>
+      <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+      <label for="organization">Organization:</label>
+      <input type="text" id="organization" name="organization" placeholder="Your organization name">
+
+      <label for="message">Project Description:</label>
+      <textarea id="message" name="message" rows="5" placeholder="Briefly describe your project..." required></textarea>
+
+      <button type="submit">Submit Request</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 EcoLab Africa. All rights reserved.</p>
+  </footer>
+</body>
+</html>
